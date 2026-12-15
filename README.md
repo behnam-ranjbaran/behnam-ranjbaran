@@ -1,14 +1,21 @@
 # Behnam Ranjbaran
 
-I work on making computer vision models run faster, especially transformer-based object detectors. I completed an MSc in Digital Electronics at Amirkabir University of Technology, where I studied how to reduce redundant computation in deformable attention.
+**Computer vision · Efficient inference · Edge AI**
 
-## Selected work
+I work on making object detectors run faster on GPUs and edge devices. I completed an MSc in Digital Electronics at Amirkabir University of Technology, where I researched efficient attention for transformer-based object detection.
 
-| Project | What’s inside |
+## Research
+
+- **Project-Last** speeds up deformable attention by moving a costly operation until after sampled features have been combined. [Lab repository](https://github.com/sweetslab/PL-MSDeformableAttn) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7597394)
+- **SparseVP** skips computations for features the detector never samples and reuses the result when queries sample the same location. Evaluated on RT-DETR and Deformable DETR.
+
+## Public projects
+
+| Project | What to explore |
 | --- | --- |
-| [Project-Last](https://github.com/sweetslab/PL-MSDeformableAttn) | Lab repository for research on speeding up deformable attention by changing when the model performs value projection. [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7597394) |
-| [QLIF in MATLAB](https://github.com/behnam-ranjbaran/QLIF-matlab) | A MATLAB neuron-model implementation with MNIST training, evaluation, and visualizations. |
+| [QLIF in MATLAB](https://github.com/behnam-ranjbaran/QLIF-matlab) | A MATLAB neuron model with MNIST training and evaluation. [Saved test confusion matrix](https://github.com/behnam-ranjbaran/QLIF-matlab/blob/master/src/Result/confusion_matrix_test.png) |
+| [Pill Reminder](https://github.com/behnam-ranjbaran/Pill-Reminder) | A Python and AWS Lambda prototype for scheduled Telegram reminders. [Architecture diagram](https://github.com/behnam-ranjbaran/Pill-Reminder/blob/master/architecture.pdf) |
 
-I also work on model quantization and edge inference, including custom CPU kernels for low-precision RT-DETR and integer-only YOLOv8 inference on FPGA.
+My applied work also includes custom CPU kernels for low-precision RT-DETR and integer-only YOLOv8 inference on FPGA.
 
 [LinkedIn](https://www.linkedin.com/in/behnam-ranjbaran-84077557/)

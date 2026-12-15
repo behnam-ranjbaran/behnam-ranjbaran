@@ -7,7 +7,7 @@ I work on making object detectors run faster on GPUs and edge devices. I complet
 ## Research
 
 - **Project-Last** speeds up deformable attention by moving a costly operation until after sampled features have been combined. [Lab repository](https://github.com/sweetslab/PL-MSDeformableAttn) · [Preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7597394)
-- **SparseVP** skips computations for features the detector never samples and reuses the result when queries sample the same location. Evaluated on RT-DETR and Deformable DETR.
+- **SparseVP** skips computations for features the detector never samples and reuses the result when queries sample the same location. Evaluated on RT-DETR and Deformable DETR. [Lab repository](https://github.com/sweetslab/SparseVP-MSDA)
 
 ## Public projects
 
